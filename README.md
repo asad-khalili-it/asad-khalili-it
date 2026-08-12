@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Asad Allah Khalili 👋
 
-<!--
-**asad-khalili-it/asad-khalili-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer & IT Professional
 
-Here are some ideas to get you started:
+10+ years of experience building web products
+from idea to production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+🚀 Web Application Development
+🎨 Frontend Development
+⚙️ Backend Development
+📊 Product & Technical Management
+
+## Core Technologies
+
+React
+Next.js
+Node.js
+AdonisJs
+PHP
+Yii
+Laravel
+Socket.Io
+MySQL
+MongoDB
+Redis
+
+## Featured Projects
+
+Typeiran
+Nobata
+Niyazino
+...
+
+## Background
+
+M.Sc. in IT Management
+Online Businesses
+
+## Connect
+
+Website
+LinkedIn
+YouTube
